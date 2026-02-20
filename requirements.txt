@@ -1,0 +1,25 @@
+# Core RAG Framework
+llama-index==0.10.55
+llama-index-core
+llama-index-vector-stores-qdrant
+llama-index-embeddings-huggingface
+llama-index-readers-file
+
+# Vector DB
+qdrant-client
+
+# Embeddings
+sentence-transformers
+
+# Local LLM
+ctransformers
+
+# PDF Parsing (VERY IMPORTANT)
+pymupdf
+
+# Environment Config
+python-dotenv
+
+# API (optional but recommended later)
+fastapi
+uvicorn
